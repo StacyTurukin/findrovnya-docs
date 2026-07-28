@@ -1,0 +1,16 @@
+# Python virtual environment
+.venv/
+
+# MkDocs generated website
+site/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Editors
+.vscode/
+
+# Operating system garbage
+.DS_Store
+Thumbs.db

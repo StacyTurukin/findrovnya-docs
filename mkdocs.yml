@@ -1,0 +1,41 @@
+site_name: FindRovnya
+site_description: Документация проекта «Ровня»
+
+theme:
+  name: material
+  language: ru
+
+  palette:
+    - scheme: slate
+      primary: black
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Включить светлую тему
+
+    - scheme: default
+      primary: black
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Включить тёмную тему
+
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+markdown_extensions:
+  - tables
+  - admonition
+  - attr_list
+  - pymdownx.details
+  - pymdownx.tasklist:
+      custom_checkbox: true
+nav:
+  - Главная: index.md
+
+  - Продукт:
+      - Продуктовый документ: product/product-document.md
